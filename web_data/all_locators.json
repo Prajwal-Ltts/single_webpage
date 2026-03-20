@@ -1,0 +1,492 @@
+{
+  "Dummy": {
+    "u": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+    e": [
+      {
+        "t": "html",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Login\n\nUsername : Admin\n\nPassword : admin123\n\nUsername\nPassword\nLogin\n\nForgot your password?\n\nOrangeHRM OS 5.8\n\n© 2005 - 2026 OrangeHRM, Inc. All rights reserved.\n\n⟳\nFetching..."
+          ],
+          [
+            "tag",
+            "html"
+          ]
+        ],
+        "x": "Login\n\nUsername : Admin\n\nPassword : admin123\n\nUsername\nPassword\nLogin\n\nForgot your password?\n\nOrangeHRM OS 5.8\n\n© 2005 - 2026 OrangeHRM, Inc. All rights reserved.\n\n⟳\nFetching..."
+      },
+      {
+        "t": "body",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Login\n\nUsername : Admin\n\nPassword : admin123\n\nUsername\nPassword\nLogin\n\nForgot your password?\n\nOrangeHRM OS 5.8\n\n© 2005 - 2026 OrangeHRM, Inc. All rights reserved.\n\n⟳\nFetching..."
+          ],
+          [
+            "tag",
+            "body"
+          ]
+        ],
+        "x": "Login\n\nUsername : Admin\n\nPassword : admin123\n\nUsername\nPassword\nLogin\n\nForgot your password?\n\nOrangeHRM OS 5.8\n\n© 2005 - 2026 OrangeHRM, Inc. All rights reserved.\n\n⟳\nFetching..."
+      },
+      {
+        "t": "div",
+        "s": 1,
+        "l": [
+          [
+            "id",
+            "app"
+          ],
+          [
+            "text",
+            "Login\n\nUsername : Admin\n\nPassword : admin123\n\nUsername\nPassword\nLogin\n\nForgot your password?\n\nOrangeHRM OS 5.8\n\n© 2005 - 2026 OrangeHRM, Inc. All rights reserved."
+          ],
+          [
+            "tag",
+            "div"
+          ]
+        ],
+        "i": "app",
+        "x": "Login\n\nUsername : Admin\n\nPassword : admin123\n\nUsername\nPassword\nLogin\n\nForgot your password?\n\nOrangeHRM OS 5.8\n\n© 2005 - 2026 OrangeHRM, Inc. All rights reserved."
+      },
+      {
+        "t": "div",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Login\n\nUsername : Admin\n\nPassword : admin123\n\nUsername\nPassword\nLogin\n\nForgot your password?\n\nOrangeHRM OS 5.8\n\n© 2005 - 2026 OrangeHRM, Inc. All rights reserved."
+          ],
+          [
+            "tag",
+            "div"
+          ]
+        ],
+        "x": "Login\n\nUsername : Admin\n\nPassword : admin123\n\nUsername\nPassword\nLogin\n\nForgot your password?\n\nOrangeHRM OS 5.8\n\n© 2005 - 2026 OrangeHRM, Inc. All rights reserved."
+      },
+      {
+        "t": "div",
+        "s": 1,
+        "l": [
+          [
+            "tag",
+            "div"
+          ]
+        ]
+      },
+      {
+        "t": "img",
+        "s": 1,
+        "l": [
+          [
+            "tag",
+            "img"
+          ]
+        ]
+      },
+      {
+        "t": "h5",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Login"
+          ],
+          [
+            "tag",
+            "h5"
+          ]
+        ],
+        "x": "Login"
+      },
+      {
+        "t": "div",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Username : Admin\n\nPassword : admin123\n\nUsername\nPassword\nLogin\n\nForgot your password?"
+          ],
+          [
+            "tag",
+            "div"
+          ]
+        ],
+        "x": "Username : Admin\n\nPassword : admin123\n\nUsername\nPassword\nLogin\n\nForgot your password?"
+      },
+      {
+        "t": "div",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Username : Admin\n\nPassword : admin123"
+          ],
+          [
+            "tag",
+            "div"
+          ]
+        ],
+        "x": "Username : Admin\n\nPassword : admin123"
+      },
+      {
+        "t": "p",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Username : Admin"
+          ],
+          [
+            "tag",
+            "p"
+          ]
+        ],
+        "x": "Username : Admin"
+      },
+      {
+        "t": "p",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Password : admin123"
+          ],
+          [
+            "tag",
+            "p"
+          ]
+        ],
+        "x": "Password : admin123"
+      },
+      {
+        "t": "form",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Username\nPassword\nLogin\n\nForgot your password?"
+          ],
+          [
+            "tag",
+            "form"
+          ]
+        ],
+        "x": "Username\nPassword\nLogin\n\nForgot your password?"
+      },
+      {
+        "t": "input",
+        "s": 1,
+        "l": [
+          [
+            "name",
+            "_token"
+          ],
+          [
+            "tag",
+            "input"
+          ]
+        ],
+        "n": "_token"
+      },
+      {
+        "t": "div",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Username"
+          ],
+          [
+            "tag",
+            "div"
+          ]
+        ],
+        "x": "Username"
+      },
+      {
+        "t": "i",
+        "s": 1,
+        "l": [
+          [
+            "tag",
+            "i"
+          ]
+        ]
+      },
+      {
+        "t": "label",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Username"
+          ],
+          [
+            "tag",
+            "label"
+          ]
+        ],
+        "x": "Username"
+      },
+      {
+        "t": "input",
+        "s": 1,
+        "l": [
+          [
+            "name",
+            "username"
+          ],
+          [
+            "tag",
+            "input"
+          ]
+        ],
+        "n": "username"
+      },
+      {
+        "t": "div",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Password"
+          ],
+          [
+            "tag",
+            "div"
+          ]
+        ],
+        "x": "Password"
+      },
+      {
+        "t": "label",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Password"
+          ],
+          [
+            "tag",
+            "label"
+          ]
+        ],
+        "x": "Password"
+      },
+      {
+        "t": "input",
+        "s": 1,
+        "l": [
+          [
+            "name",
+            "password"
+          ],
+          [
+            "tag",
+            "input"
+          ]
+        ],
+        "n": "password"
+      },
+      {
+        "t": "div",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Login"
+          ],
+          [
+            "tag",
+            "div"
+          ]
+        ],
+        "x": "Login"
+      },
+      {
+        "t": "button",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Login"
+          ],
+          [
+            "tag",
+            "button"
+          ]
+        ],
+        "x": "Login"
+      },
+      {
+        "t": "div",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Forgot your password?"
+          ],
+          [
+            "tag",
+            "div"
+          ]
+        ],
+        "x": "Forgot your password?"
+      },
+      {
+        "t": "p",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "Forgot your password?"
+          ],
+          [
+            "tag",
+            "p"
+          ]
+        ],
+        "x": "Forgot your password?"
+      },
+      {
+        "t": "div",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "OrangeHRM OS 5.8\n\n© 2005 - 2026 OrangeHRM, Inc. All rights reserved."
+          ],
+          [
+            "tag",
+            "div"
+          ]
+        ],
+        "x": "OrangeHRM OS 5.8\n\n© 2005 - 2026 OrangeHRM, Inc. All rights reserved."
+      },
+      {
+        "t": "a",
+        "s": 1,
+        "l": [
+          [
+            "tag",
+            "a"
+          ]
+        ]
+      },
+      {
+        "t": "svg",
+        "s": 1,
+        "l": [
+          [
+            "role",
+            "presentation"
+          ],
+          [
+            "tag",
+            "svg"
+          ]
+        ],
+        "r": "presentation"
+      },
+      {
+        "t": "g",
+        "s": 1,
+        "l": [
+          [
+            "tag",
+            "g"
+          ]
+        ]
+      },
+      {
+        "t": "path",
+        "s": 1,
+        "l": [
+          [
+            "tag",
+            "path"
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "OrangeHRM OS 5.8"
+          ],
+          [
+            "tag",
+            "p"
+          ]
+        ],
+        "x": "OrangeHRM OS 5.8"
+      },
+      {
+        "t": "p",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "© 2005 - 2026 OrangeHRM, Inc. All rights reserved."
+          ],
+          [
+            "tag",
+            "p"
+          ]
+        ],
+        "x": "© 2005 - 2026 OrangeHRM, Inc. All rights reserved."
+      },
+      {
+        "t": "a",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "OrangeHRM, Inc"
+          ],
+          [
+            "tag",
+            "a"
+          ]
+        ],
+        "x": "OrangeHRM, Inc"
+      },
+      {
+        "t": "button",
+        "s": 1,
+        "l": [
+          [
+            "text",
+            "⟳"
+          ],
+          [
+            "tag",
+            "button"
+          ]
+        ],
+        "x": "⟳"
+      },
+      {
+        "t": "button",
+        "s": 0,
+        "l": [
+          [
+            "text",
+            "Fetching..."
+          ],
+          [
+            "tag",
+            "button"
+          ]
+        ],
+        "x": "Fetching..."
+      }
+    ]
+  }
+}

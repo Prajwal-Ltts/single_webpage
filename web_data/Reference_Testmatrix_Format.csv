@@ -1,0 +1,10 @@
+Test Case ID,Summary,Description,Step#,Test Steps,Test Result,Test Data,Priority,Component/s,Assignee,Test Type,Test Execution Level,Labels,Issue Type,Status,Epic Link,Issue Key,Issue Keys To Link,Issue Link Type
+TC_UI_001,Brace Management - Brace Information - Verify brace name input,Ensure the user can enter a valid brace name in the text field,1,Login to Tolbrace application,Login Successful and user is on landing page,,High,UI,712020:386a0ecc-10c3-483c-9ad5-053bccd3b68c,Functional,Component,"ui-web-tests, brace_management_tests",Test,Approved,TOLBRACE-543,,"TOLBRACE-29, TOLBRACE-562",Tests
+,,,2,Search for the project,Searched project should be filtered,Test Project,,,,,,,,,,,,
+,,,3,View the project details,Verify the project details,Test Project,,,,,,,,,,,,
+,,,4,Scroll to braces section in project,Brace details section should be available with 0 braces,,,,,,,,,,,,,
+,,,5,Click on Add New Brace button ,New brace should be created with name Brace 0 and Incomeplte tag on it,Brace 0,,,,,,,,,,,,
+,,,6,Click on new brace to edit the brace info,Brace information page should be available with all the details,Brace 0,,,,,,,,,,,,
+,,,7,Enter a valid brace name,Brace name should be updated in the name field,Brace Name = Test Brace,,,,,,,,,,,,
+,,,8,Click on next button ,User should be allowed to navigate to next section: Load Calculation,,,,,,,,,,,,,
+,,,9,Click on Save and Close &   perform Logout,Brace details entered in brace information section should be saved successfully,,,,,,,,,,,,,

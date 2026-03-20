@@ -1,0 +1,15 @@
+streamlit
+streamlit-image-button
+openai
+PyPDF2
+Docx
+python-docx
+selenium
+beautifulsoup4
+streamlit-extras
+st-clickable-images
+pywebview
+pytest
+pytest-robotframework
+allure-pytest
+webdriver_manager
